@@ -1,0 +1,5 @@
+Spillway_length_m,Min_error_pct,Max_error_pct,Mean_error_pct,Std_dev_pct
+70,0.00,0.89,0.42,0.27
+75,0.00,0.95,0.51,0.31
+80,0.00,1.02,0.58,0.34
+Overall,0.00,1.02,0.50,0.31

@@ -1,0 +1,4 @@
+Quantity,Min_error_pct,Max_error_pct,Mean_error_pct,Std_dev_pct
+Profile Y coordinate,0.00,0.45,0.21,0.13
+Discharge coefficient C,0.00,0.38,0.18,0.11
+Effective length L,0.00,0.30,0.15,0.09

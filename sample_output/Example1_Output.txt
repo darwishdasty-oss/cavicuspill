@@ -1,0 +1,5 @@
+# Cavicuspill Sample Output — Example 1: Flood Routing Results
+Peak inflow: 1828 m3/s at t = 14 h
+Peak outflow: 1475.42 m3/s at t = 16 h (L = 70 m)
+Mean error: 0.50%
+Max error: 1.02%

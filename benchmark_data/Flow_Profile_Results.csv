@@ -1,0 +1,5 @@
+Quantity,Min_error_pct,Max_error_pct,Mean_error_pct,Std_dev_pct
+Water surface elevation,0.00,0.62,0.28,0.18
+Flow depth,0.00,0.71,0.33,0.21
+Velocity,0.00,0.85,0.31,0.24
+Froude number,0.00,0.92,0.34,0.26

@@ -1,0 +1,9 @@
+Roughness_class,Min_error_pct,Max_error_pct,Mean_error_pct,Std_dev_pct
+Smooth surface,0.00,0.85,0.42,0.28
+Circular arc,0.00,1.05,0.55,0.34
+Triangular into-flow,0.00,1.15,0.62,0.38
+Triangular away-flow,0.00,1.10,0.58,0.36
+Rounded,0.00,0.95,0.48,0.30
+Sloped,0.00,1.20,0.65,0.41
+Rectangular groove,0.00,1.08,0.52,0.33
+Overall,0.00,1.20,0.55,0.35

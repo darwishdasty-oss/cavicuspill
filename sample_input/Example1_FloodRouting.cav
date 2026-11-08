@@ -1,0 +1,8 @@
+# Cavicuspill Sample Input — Example 1: Flood Routing (Pulse Method)
+crest_elevation = 55.0  # m
+reservoir_volume = 42.0e6  # m3
+L_min = 70.0  # m
+L_max = 80.0  # m
+b = 5.0  # m
+C = 2.225
+delta_t = 2.0  # hours
