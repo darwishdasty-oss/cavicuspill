@@ -1,33 +1,18 @@
-# Cavicuspill v12 — Integrated Calculation Software for Cavitation Analysis, Flood Routing, and Spillway Design
+# Original Zenodo README (v1.2 era) — retired copy
 
-## Manuscript
-Companion software to the manuscript submitted to Results in Engineering (Elsevier, RINENG-D-26-17235).
+The README that accompanied version 1.2 of the Zenodo deposit is preserved
+inside the Zenodo record itself:
 
-## Contents
-- source_code/ — Visual Basic 6.0 project (41 files)
-- executable/ — Cavicuspill.exe + OCX runtime components
-- benchmark_data/ — USBR benchmark verification (CSV files)
-- sample_input/ — Example input files
-- sample_output/ — Example output files
-- documentation/ — User Manual + Algorithm Documentation
-- thesis/ — Source MSc thesis (Hebah 2004, 199 pages)
-- manuscript/ — Revised manuscript v12
+- Concept DOI: 10.5281/zenodo.22817893 (version 1.2, 2026)
 
-## License
-CC-BY 4.0
+This working copy was retired in v1.2.1 so that the repository keeps one
+current README (see the root [`README.md`](../README.md)) and one current
+citation block ([`CITATION.cff`](../CITATION.cff)). The retired copy carried
+an outdated submission note and a placeholder DOI; neither is reproduced
+here.
 
-## Author
-Abbas Ahmed Mohammed Hebah
-Email: abbas74.hebah@gmail.com
-ORCID: 0009-0000-5689-2157
-University of Sana'a, Yemen
-
-## Citation
-@software{hebah_2026_cavicuspill,
-  author = {Hebah, Abbas Ahmed Mohammed},
-  title = {Cavicuspill: An Integrated Calculation Software for Cavitation Analysis, Flood Routing, and Spillway Design},
-  year = 2026,
-  publisher = {Zenodo},
-  version = {v12},
-  doi = {10.5281/zenodo.[XXXXXXX]}
-}
+- Source-code layout: unchanged since v1.2 (`source_code/`, `executable/`,
+  `benchmark_data/`, `sample_input/`, `sample_output/`, `documentation/`,
+  `thesis/`).
+- What v1.2.1 adds: `verification_data/`, `verification_scripts/`,
+  `CITATION.cff`, `executable/INSTALL.bat`, `executable/DEPENDENCIES.md`.

@@ -1,0 +1,11 @@
+{
+ "manual_vs_software_routing_tables_identical": {
+  "L70": true,
+  "L75": true,
+  "L80": true
+ },
+ "cavitation_flow_sigma_identical": true,
+ "uniform_roughness_identical": true,
+ "flow_profile_Y_differing_stations": 47,
+ "flow_profile_V_differing_stations": 0
+}

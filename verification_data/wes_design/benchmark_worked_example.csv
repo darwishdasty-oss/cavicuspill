@@ -1,0 +1,32 @@
+quantity,value,source
+weir_coefficient_C,2.225,thesis 4-2
+crest_length_L_m,75.0,thesis 4-2
+design_discharge_m3s,2000.0,thesis 4-2
+upstream_level_m,1000.0,thesis 4-2
+downstream_level_m,964.0,thesis 4-2
+drop_Z_m,36.0,Z = 1000-964
+crest_to_heel_distance_m,47.5,thesis 4-2 item 8
+downstream_face_slope,-0.6,thesis 4-2 item 9
+effective_head_He_m,5.237,Q = C L He^1.5
+approach_velocity_Va_ms,0.74,Q/((P+Hd)*L)
+approach_head_Ha_m,0.028,Va^2/2g
+design_head_Hd_m_as_printed,5.2,thesis (manuscript reports 5.209)
+crest_height_P_m,30.8,P = 36 - Hd
+P_over_Hd,5.92,criterion > 1.33
+He_over_Hd,1.007,0.5% criterion
+upstream_quadrant_y_eq,y = -0.123 X^1.85,"K=0.5, n=1.85"
+slope_change_point_Xc_m,10.41,thesis step 4
+slope_change_point_Yc_m,-9.38,thesis step 4
+toe_velocity_V1_ms,25.6,sqrt(2g(Z-Hd/2))
+toe_radius_R_m_as_printed,14.18,R = 0.305*10^((V1+6.4Hd+4.88)/(3.6Hd+19.52))
+toe_radius_adopted_m,14.0,thesis
+a_over_Hd,0.175,table 4-17
+b_over_Hd,0.282,table 4-17
+r1_over_Hd,0.5,table 4-17
+r2_over_Hd,0.2,table 4-17
+K,0.5,table 4-17
+n_exponent,1.85,table 4-17
+a_m,0.91,0.175*5.2
+b_m,1.47,0.282*5.2
+r1_m,2.6,0.50*5.2
+r2_m,1.04,0.20*5.2

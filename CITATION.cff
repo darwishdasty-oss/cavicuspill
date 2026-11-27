@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+authors:
+  - family-names: Hebah
+    given-names: Abbas Ahmed Mohammed
+    orcid: "https://orcid.org/0009-0000-5689-2157"
+    affiliation: "Department of Civil Engineering, University of Sana'a, Yemen; Water and Environment Center"
+title: "Cavicuspill: An Integrated Calculation Software for Cavitation Analysis, Flood Routing, and Spillway Design in Open-Channel Hydraulic Structures"
+version: v1.2.1
+doi: 10.5281/zenodo.22817893
+date-released: 2026-11-27
+license: CC-BY-4.0
+repository-code: "https://github.com/darwishdasty-oss/cavicuspill"
+keywords:
+  - spillway hydraulics
+  - cavitation index
+  - flood routing
+  - WES spillway design
+  - standard step method
+  - Visual Basic 6

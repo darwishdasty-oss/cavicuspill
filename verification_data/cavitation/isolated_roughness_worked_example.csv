@@ -1,0 +1,13 @@
+quantity,value,source
+class,triangular into-flow,thesis eq 2-129 / EM-42 fig 2-5 (Holl 1960)
+a,0.361,EM-42 fig 2-5 table
+b,0.196,EM-42 fig 2-5 table
+C,0.152,EM-42 fig 2-5 table
+H_m,0.002,thesis 4-4
+x_m,10.0005,thesis 4-4
+V_ms,16.079,thesis table 4-18 part2 station 10
+nu_m2s_at_10C,1.307e-06,thesis table 2-5
+Xb_m,13.258,thesis worked example
+Reynolds_Rx,163102817.1,thesis worked example
+delta_m,0.1148,delta = 0.38*Xb/Rx^0.2
+sigma_r_result,0.565,sigma_r = C*(H/delta)^a*(V*delta/nu)^b

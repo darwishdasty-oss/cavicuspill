@@ -1,52 +1,92 @@
-# Cavicuspill v1.2
+# Cavicuspill v1.2.1
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22817893.svg)](https://doi.org/10.5281/zenodo.22817893)
 [![License: CC-BY 4.0](https://img.shields.io/badge/License-CC--BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/legalcode)
 
-**Cavicuspill** is an integrated calculation software for **cavitation analysis, flood routing, and spillway design** in open-channel hydraulic structures. It bundles five computation modules in one desktop tool:
+**Cavicuspill** is an integrated desktop calculation tool for open-channel
+hydraulic structures, implemented in Microsoft Visual Basic 6.0. It couples
+four verified calculation modules in one interactive session:
 
-1. **Flood Routing** — Pulse (modified Puls) method
-2. **Flow Profile** — Standard Step method with pressure-flow correction
-3. **WES Spillway Design** — crest profiles for seven section shapes (circular, egg, horseshoe, modified horseshoe, triangular, rectangular, trapezoidal)
-4. **Cavitation Index** — six roughness classes per Falvey (1990), IAPWS-IF97 water properties (T = 5–100 °C)
-5. **Aerator Design** — jet trajectory and air-demand estimation
+1. **Flood routing** — level-pool routing by the *Puls method*;
+2. **WES spillway-profile design** — standard Waterways Experiment Station
+   crest geometry from the design discharge;
+3. **Gradually varied flow analysis** — *Standard Step Method* with
+   centrifugal pressure correction on curved surfaces;
+4. **Cavitation index computation** — flow index per station, isolated
+   roughness classes (per EM-42), and uniform roughness.
 
-Companion software to the manuscript submitted to **SoftwareX** (Elsevier).
+plus a preliminary aerator-support routine that is *not* verified and is
+excluded from all verification claims. Water temperature is an explicit
+input from 5 to 100 degrees Celsius through a documented property table.
+
+## Status
+
+This repository is the permanent source distribution of **version v1.2.1**.
+The code is unchanged from version 1.2 — the version documented and verified
+in the companion manuscript and archived on Zenodo:
+[DOI 10.5281/zenodo.22817893](https://doi.org/10.5281/zenodo.22817893).
+
+The tool reports hydraulic indicators (water-surface profiles, cavitation
+indices, routing hydrographs, WES design geometry) and compares them with
+published reference thresholds; the engineering safety judgement remains with
+the design engineer.
+
+## What is new in v1.2.1
+
+- Documentation hardened and aligned with the implementation (level-pool
+  *Puls* terminology and the reporting-versus-judgement wording).
+- Complete point-by-point verification record released as machine-readable
+  tables under `verification_data/`, with transparent anomaly notes
+  (`verification_data/ANOMALIES.md`) and a reproducibility gate script
+  (`verification_scripts/d01_stats_gate.py`).
+- `executable/INSTALL.bat` + `executable/DEPENDENCIES.md`: one-click
+  registration cure for the known clean-Windows failure *"could not register
+  the libraries. No modules were enabled."*
+- Machine-readable citation metadata: [`CITATION.cff`](CITATION.cff).
+- Corrected project metadata in `source_code/Cavicuspill.vbp` (product name,
+  version and copyright fields).
 
 ## Repository structure
 
 | Folder | Contents |
 | --- | --- |
 | `source_code/` | Visual Basic 6.0 project (forms, modules, `.vbp` project file) |
-| `executable/` | `Cavicuspill.exe` + OCX runtime components (`VSFLEX7L.OCX`, `cfx32.ocx`, `vsflex.zip`) |
-| `benchmark_data/` | USBR benchmark verification results (CSV) |
+| `executable/` | `Cavicuspill.exe` + OCX runtime components (`VSFLEX7L.OCX`, `cfx32.ocx`, `vsflex.zip`), plus `INSTALL.bat` and `DEPENDENCIES.md` |
+| `verification_data/` | Point-by-point benchmark tables and input conditions (v1.2.1) |
+| `verification_scripts/` | Reproducibility gate script (v1.2.1) |
+| `benchmark_data/` | v1.2 summary verification results (CSV, retained) |
 | `sample_input/` | Example project file (`Example1_FloodRouting.cav`) |
 | `sample_output/` | Example output file |
 | `documentation/` | User manual, algorithm documentation, original Zenodo README |
 | `thesis/` | Source MSc thesis (Hebah 2004, 199 pages) |
 
-## Getting started
+## Getting started (Windows)
 
 1. Download or clone this repository.
-2. Run `executable/Cavicuspill.exe` (32-bit Windows application).
-3. On 64-bit Windows, register the grid and chart OCX components once, using the 32-bit `regsvr32` (`C:\Windows\SysWOW64\regsvr32.exe`):
-   ```bat
-   C:\Windows\SysWOW64\regsvr32.exe executable\VSFLEX7L.OCX
-   C:\Windows\SysWOW64\regsvr32.exe executable\cfx32.ocx
-   ```
-4. Select a module from the **Modules** menu, enter input parameters, and click **Compute**.
+2. Right-click `executable/INSTALL.bat` and choose **Run as administrator**
+   (registers the six OCX dependencies once — see
+   `executable/DEPENDENCIES.md`).
+3. Run `executable/Cavicuspill.exe` and follow the seven-menu workflow
+   described in [`documentation/User_Manual.md`](documentation/User_Manual.md).
 
-See [`documentation/User_Manual.md`](documentation/User_Manual.md) and [`documentation/Algorithm_Documentation.md`](documentation/Algorithm_Documentation.md) for details, and `benchmark_data/` for USBR benchmark verification.
+If a control still fails to register, `executable/DEPENDENCIES.md` section 4
+documents the manual fallback with the 32-bit `regsvr32`
+(`C:\Windows\SysWOW64\regsvr32.exe`).
 
-## Requirements
+## Verification
 
-- Windows (32-bit executable; runs on 64-bit Windows 10/11)
-- Visual Basic 6.0 runtime + bundled OCX components (no internet required after download)
-- To rebuild from source: Visual Basic 6.0 IDE (project file `source_code/Cavicuspill.vbp`)
+Every numerical claim of the companion manuscript is tied to the
+machine-readable benchmark tables in `verification_data/` (reference working
+tables for three candidate routing lengths, 47-station flow-profile pairing,
+flow and roughness cavitation tables, WES design-chain benchmark), together
+with `verification_data/ANOMALIES.md` which documents known discrepancies in
+the source thesis transparently. The v1.2 quick summaries are retained in
+`benchmark_data/`; the v1.2.1 record supersedes them for citation purposes.
 
 ## Citation
 
-If you use Cavicuspill, please cite the Zenodo record:
+If you use Cavicuspill, please cite the Zenodo record (concept DOI — it
+resolves to the latest archived version; see also [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex
 @software{hebah_2026_cavicuspill,
@@ -56,7 +96,7 @@ If you use Cavicuspill, please cite the Zenodo record:
              Hydraulic Structures},
   year    = {2026},
   publisher = {Zenodo},
-  version = {v1.2},
+  version = {v1.2.1},
   doi     = {10.5281/zenodo.22817893},
   url     = {https://doi.org/10.5281/zenodo.22817893}
 }
@@ -65,7 +105,8 @@ If you use Cavicuspill, please cite the Zenodo record:
 ## Author
 
 **Abbas Ahmed Mohammed Hebah**
-University of Sana'a, Yemen
+Department of Civil Engineering, University of Sana'a, Yemen; Water and
+Environment Center
 ORCID: [0009-0000-5689-2157](https://orcid.org/0009-0000-5689-2157)
 
 ## License

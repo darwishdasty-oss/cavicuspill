@@ -1,0 +1,7 @@
+irregularity,flow_dims,data_source,a,b,C
+Triangles (into-flow),2,"Holl, 1960",0.361,0.196,0.152
+Circular arcs (into-flow),2,"Hall, 1960",0.344,0.267,0.041
+Hemispheres,3,"Benson, 1966",0.439,0.298,0.0108
+Cones,3,"Benson, 1966",0.632,0.45,0.00328
+Cylinders,3,"Benson, 1966",0.737,0.55,0.00117
+Slots (grooves),2,"Bohn, 1972",0.041,0.51,0.000314

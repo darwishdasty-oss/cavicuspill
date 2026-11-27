@@ -1,0 +1,19 @@
+parameter,value,source
+crest_elevation_m,55.0,thesis 4-2-A / manuscript
+initial_volume_m3,42000000.0,thesis 4-2-A / manuscript
+grid_divisions_n1,5,thesis 4-2-A
+grid_subdivisions_n2,10,thesis 4-2-A
+spillway_lengths_m,70/75/80,thesis 4-2-A
+length_step_b_m,5.0,thesis 4-2-A
+weir_coefficient_C,2.225,thesis 4-2-A
+routing_dt_h,2.0,thesis 4-2-A
+design_discharge_Qd_m3s,2000.0,thesis 4-2 (separate design benchmark)
+design_crest_length_m,75.0,thesis 4-2
+upstream_water_level_m,1000.0,thesis 4-2
+downstream_apron_m,964.0,thesis 4-2
+manning_n,0.013,thesis 4-3
+starting_depth_y1_m,4.15,thesis 4-3
+water_temperature_C,10.0,thesis 4-3
+roughness_height_H_m,0.002,thesis 4-4 isolated-roughness example
+roughness_station_x_m,10.0005,thesis 4-4 isolated-roughness example
+prototype_criterion_sigma,0.2,EM-42 criterion
