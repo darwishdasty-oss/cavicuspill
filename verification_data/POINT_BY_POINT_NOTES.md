@@ -7,7 +7,7 @@
 | `input_conditions/inflow_hydrograph.csv` | 21 ordinates, 2 h, peak 1,828 m3/s @ 14 h (arithmetic-verified against the I1+I2 column of all three reference tables) | 21 |
 | `input_conditions/reservoir_elevation_volume_thesis_as_printed.csv` | E-V table as printed, corrupted rows flagged | 51 |
 | `input_conditions/benchmark_parameters.csv` | every benchmark scalar with its source | 18 |
-| `routing/reference_working_table_L70/L75/L80.csv` | hand-computed Pulse working tables (thesis 4-7/4-8/4-9) | 21 each |
+| `routing/reference_working_table_L70/L75/L80.csv` | hand-computed Puls working tables (thesis 4-7/4-8/4-9) | 21 each |
 | `flow_profile/manual/` | thesis Table 4-18: geometry, hydraulic, solver parts | 47 each |
 | `flow_profile/software/` | thesis Table 4-19: same three parts | 47 each |
 | `flow_profile/manual_vs_software_Y_and_V.csv` | per-station pairing of depth and velocity | 47 |
