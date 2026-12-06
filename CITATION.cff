@@ -7,8 +7,8 @@ authors:
     affiliation: "Department of Civil Engineering, University of Sana'a, Yemen; Water and Environment Center"
 title: "Cavicuspill: An Integrated Calculation Software for Cavitation Analysis, Flood Routing, and Spillway Design in Open-Channel Hydraulic Structures"
 version: v1.2.4
-# Concept DOI (resolves to the newest version). After the GitHub release mints
-# the version-specific DOI on Zenodo, you may switch this to that version DOI.
+# Concept DOI (resolves to the newest version). The version-specific DOI of
+# the current release v1.2.4 is listed under related-identifiers below.
 doi: 10.5281/zenodo.22817892
 date-released: 2026-12-06
 license: CC-BY-4.0
@@ -21,6 +21,9 @@ keywords:
   - standard step method
   - Visual Basic 6
 related-identifiers:
+  - identifier: 10.5281/zenodo.24905417
+    relation-type: documents
+    description: "v1.2.4 release (current): metadata and provenance cure; code unchanged"
   - identifier: 10.5281/zenodo.24805348
     relation-type: documents
     description: "v1.2.3 release: hardened documentation and complete machine-readable verification data"
