@@ -4,7 +4,7 @@ This document states the equations implemented by each module, maps every
 algorithm to the source file that carries it, and describes the numerical
 limits. It replaces the 856-byte skeleton distributed with the v1.2 deposit.
 Sources: USBR Engineering Monograph 42 (Falvey, 1990); the author's M.Sc.
-thesis (University of Sana'a, 2004) shipped with the deposit; the companion
+thesis (Iran University of Science and Technology, Tehran, Iran, 2004) shipped with the deposit; the companion
 manuscript.
 
 ---

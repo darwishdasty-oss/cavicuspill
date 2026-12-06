@@ -82,6 +82,7 @@ flow and roughness cavitation tables, WES design-chain benchmark), together
 with `verification_data/ANOMALIES.md` which documents known discrepancies in
 the source thesis transparently. The v1.2 quick summaries are retained in
 `benchmark_data/`; the v1.2.1 record supersedes them for citation purposes.
+The clean elevation-volume curve actually consumed by the software is `verification_data/input_conditions/reservoir_elevation_volume_corrected.csv`; the thesis print block (`reservoir_elevation_volume_thesis_as_printed.csv`, retained for provenance) carries a decimal-shift misprint of it at 58.1-59.9 m.
 
 ## Citation
 

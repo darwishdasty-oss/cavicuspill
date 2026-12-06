@@ -1,12 +1,12 @@
 c1c8b78090c098b322a319534af25495 *./.gitignore
-f3a93f7d9e91f3af9ad578eae94a03e0 *./CITATION.cff
+31e43a0877b0d0803d80ba2a6ee6af34 *./CITATION.cff
 104221168daabc28ccaf3d78b6f33ef9 *./LICENSE
-c4ef3a097fe6d3e6d6498f39c6735642 *./README.md
+9f7918e15792f36043f239c3cc9a5e62 *./README.md
 0a441f3df3a4584d42b73a5da24887dd *./benchmark_data/Cavitation_Index_Results.csv
 d5ae03ab9d70f530fe3f0c0722bba4eb *./benchmark_data/Flood_Routing_Summary.csv
 aa6fec577619cb97278dfb16d406f41e *./benchmark_data/Flow_Profile_Results.csv
 67d519d5e11bc5952f0c8ccfdad2994d *./benchmark_data/WES_Profile_Results.csv
-482ec9e5be26fe89245d5765833e4575 *./documentation/Algorithm_Documentation.md
+fc07c984312b3b1487fabc49af2c94df *./documentation/Algorithm_Documentation.md
 38f774ff0df8658680850af3c5039c27 *./documentation/User_Manual.md
 930d8f0da7792b20c15325a2c91b6a9b *./documentation/ZENODO_README_original.md
 caa56f3e2f40a8151f9b78292a1317a7 *./executable/Cavicuspill.exe
@@ -24,7 +24,7 @@ d62749f265dac331b24839a066544cd3 *./executable/vsflex.zip
 ce9435f461a337f61f4482866f14c8a2 *./source_code/AirEntrainment.frm
 fe0cd618c1bdecf3133dd3dd9076d6b1 *./source_code/Cavicuspill.frm
 08485f9d5a1399e817a05b43e313ef6d *./source_code/Cavicuspill.frx
-6aa355fa7919f5f6492d57165b8afb6a *./source_code/Cavicuspill.vbp
+e4dcc1d47cb7cba0552c5eeff7b2c35c *./source_code/Cavicuspill.vbp
 02be743effae11dc555378245e91f455 *./source_code/Cavicuspill.vbw
 2720671a0772f8e454c1a91626cf1908 *./source_code/CavitationNo.frm
 748c54a4f382c53973a570403403ad5f *./source_code/Circular.frm
@@ -82,6 +82,7 @@ a0c6bd2b7a403178cc1a0573bb08ac28 *./verification_data/flow_profile/software/part
 832539b29725131000ed23749f399542 *./verification_data/flow_profile/software/part3_solver_terms_software.csv
 9ee3c9cfeb2eeaa6beeb13812bc2e033 *./verification_data/input_conditions/benchmark_parameters.csv
 9ec92b9c441be8ab3853d2b283661ec6 *./verification_data/input_conditions/inflow_hydrograph.csv
+0af0bb7f2843c0e2ebae2f869303255b *./verification_data/input_conditions/reservoir_elevation_volume_corrected.csv
 1ec671369c589c4ae3960cbbb9ebf3ed *./verification_data/input_conditions/reservoir_elevation_volume_thesis_as_printed.csv
 11ad9ce278975e6499b68d6080427f91 *./verification_data/routing/reference_working_table_L70.csv
 f127404ef2e87757478862e42a34ff83 *./verification_data/routing/reference_working_table_L75.csv

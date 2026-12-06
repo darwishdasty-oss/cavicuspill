@@ -6,9 +6,11 @@ authors:
     orcid: "https://orcid.org/0009-0000-5689-2157"
     affiliation: "Department of Civil Engineering, University of Sana'a, Yemen; Water and Environment Center"
 title: "Cavicuspill: An Integrated Calculation Software for Cavitation Analysis, Flood Routing, and Spillway Design in Open-Channel Hydraulic Structures"
-version: v1.2.1
-doi: 10.5281/zenodo.22817893
-date-released: 2026-11-27
+version: v1.2.4
+# Concept DOI (resolves to the newest version). After the GitHub release mints
+# the version-specific DOI on Zenodo, you may switch this to that version DOI.
+doi: 10.5281/zenodo.22817892
+date-released: 2026-12-06
 license: CC-BY-4.0
 repository-code: "https://github.com/darwishdasty-oss/cavicuspill"
 keywords:
@@ -18,3 +20,10 @@ keywords:
   - WES spillway design
   - standard step method
   - Visual Basic 6
+related-identifiers:
+  - identifier: 10.5281/zenodo.24805348
+    relation-type: documents
+    description: "v1.2.3 release: hardened documentation and complete machine-readable verification data"
+  - identifier: 10.5281/zenodo.22817893
+    relation-type: is-supplement-to
+    description: "v1.2 release: full VB6 source project, compiled executable, OCX runtime, and the author's M.Sc. thesis"
